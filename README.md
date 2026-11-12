@@ -26,6 +26,7 @@ Needs Android 8.0 or newer.
 
 Some phones add one more step:
 
+- **Google Play Protect** may say the app is unrecognized or that it hasn't seen it before. This is normal for apps installed outside the Play Store. Tap **More details › Install anyway**.
 - **Samsung**: if installation is blocked by *Auto Blocker*, go to Settings › Security and privacy › Auto Blocker, turn it off, install, then turn it back on.
 - **Honor / Huawei**: if *Pure mode* blocks it, search "Pure mode" in Settings and turn it off for the install.
 - **Xiaomi / Redmi / POCO**: tap through the security scan and choose **Install anyway**.
@@ -36,7 +37,7 @@ Download the new version and install it **over the old one**. Your paintings sta
 
 ⚠️ **Don't uninstall first.** Paintings are stored on your phone, so uninstalling deletes them.
 
-The app doesn't check for updates by itself. To hear about new versions, tap **Watch › Custom › Releases** at the top of this page (needs a GitHub account), or follow [@wangbin_art](https://www.instagram.com/wangbin_art/) on Instagram.
+From version 1.3, the app checks this page once a day and shows **Update to x.x** at the bottom of the More menu when a new version is out; tap it to see what's new and open the download page. It never downloads or installs anything by itself. You can also tap **Watch › Custom › Releases** at the top of this page (needs a GitHub account), or follow [@wangbin_art](https://www.instagram.com/wangbin_art/) on Instagram.
 
 ## Free and Pro
 
@@ -62,7 +63,7 @@ The Gumroad license only works in this APK version. The Google Play version is a
 
 ## Privacy
 
-Pocket Easel has no account, no ads and no analytics. Your paintings never leave your phone unless you share them. The only time the app goes online is to check your license key with Gumroad. Full [privacy policy](https://cumbersome-belief-de6.notion.site/Pocket-Easel-Privacy-Policy-Android-APK-version-7354bd5b89308293a8bf819d85df250d).
+Pocket Easel has no account, no ads and no analytics. Your paintings never leave your phone unless you share them. The app goes online for only two things: checking your license key with Gumroad, and, once a day, asking GitHub whether a new version is out (nothing about you or your paintings is sent). Full [privacy policy](https://cumbersome-belief-de6.notion.site/Pocket-Easel-Privacy-Policy-Android-APK-version-7354bd5b89308293a8bf819d85df250d).
 
 ## Is this file genuine?
 
